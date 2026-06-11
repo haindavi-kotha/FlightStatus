@@ -19,7 +19,7 @@ responses into a single unified status model, and displays the result.
 UseCase/
 ├── README.md              # this file
 ├── spec.md                # data model + interfaces (written first)
-├── FlightStatus.sln
+├── FlightStatus.slnx       # .NET 10 solution
 ├── FlightStatus.Api/       # .NET Minimal API
 │   ├── Models/             # FlightStatusCode, RawProviderResponse, FlightStatusResult
 │   ├── Providers/          # IFlightStatusProvider + AeroTrack & QuickFlight stubs
