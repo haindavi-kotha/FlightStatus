@@ -1,0 +1,23 @@
+<form class="search" (ngSubmit)="submit()" #form="ngForm" novalidate>
+  <div class="field">
+    <label for="flightNumber">Flight number</label>
+    <input
+      id="flightNumber"
+      name="flightNumber"
+      type="text"
+      placeholder="e.g. SK100"
+      autocomplete="off"
+      required
+      [(ngModel)]="flightNumber"
+    />
+  </div>
+
+  <div class="field">
+    <label for="date">Date</label>
+    <input id="date" name="date" type="date" required [(ngModel)]="date" />
+  </div>
+
+  <button type="submit" [disabled]="loading || form.invalid">
+    {{ loading ? 'Searching…' : 'Check status' }}
+  </button>
+</form>

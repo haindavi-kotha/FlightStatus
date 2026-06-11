@@ -1,0 +1,80 @@
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.flight {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.date {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+}
+
+.status {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* Colour coding from the brief. */
+.status--green {
+  background: #15803d;
+}
+.status--amber {
+  background: #b45309;
+}
+.status--red {
+  background: #b91c1c;
+}
+.status--grey {
+  background: #6b7280;
+}
+
+.message {
+  margin: 1rem 0 0;
+  color: var(--muted);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4rem 1.25rem;
+  margin: 1.25rem 0 0;
+}
+
+.details dt {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.details dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.8rem;
+}

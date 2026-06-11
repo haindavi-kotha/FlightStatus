@@ -1,0 +1,19 @@
+<main class="page">
+  <header class="masthead">
+    <h1>SkyRoute</h1>
+    <p>Flight Status lookup</p>
+  </header>
+
+  <section class="panel">
+    <app-flight-search [loading]="loading" (search)="onSearch($event)"></app-flight-search>
+  </section>
+
+  <section class="results" aria-live="polite">
+    <p class="error" *ngIf="error" role="alert">{{ error }}</p>
+
+    <app-flight-result-card
+      *ngIf="result && !error"
+      [result]="result"
+    ></app-flight-result-card>
+  </section>
+</main>

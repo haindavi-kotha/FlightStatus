@@ -1,0 +1,38 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--brand);
+  letter-spacing: -0.01em;
+}
+
+.masthead p {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+}
+
+.panel {
+  margin-top: 1.75rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.results {
+  margin-top: 1.5rem;
+}
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 0.9rem 1.1rem;
+  border-radius: 10px;
+  margin: 0;
+}

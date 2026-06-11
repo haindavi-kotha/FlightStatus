@@ -1,0 +1,56 @@
+<article class="card">
+  <header class="card__header">
+    <div>
+      <h2 class="flight">{{ result.flightNumber }}</h2>
+      <p class="date">{{ result.date }}</p>
+    </div>
+    <span class="status" [class]="statusClass">{{ result.status }}</span>
+  </header>
+
+  <p class="message" *ngIf="result.message">{{ result.message }}</p>
+
+  <dl class="details">
+    <ng-container *ngIf="result.scheduledDepartureUtc as schedDep">
+      <dt>Scheduled departure</dt>
+      <dd>{{ schedDep | date: 'medium' : 'UTC' }} UTC</dd>
+    </ng-container>
+
+    <ng-container *ngIf="result.actualDepartureUtc as actualDep">
+      <dt>Actual departure</dt>
+      <dd>{{ actualDep | date: 'medium' : 'UTC' }} UTC</dd>
+    </ng-container>
+
+    <ng-container *ngIf="result.scheduledArrivalUtc as schedArr">
+      <dt>Scheduled arrival</dt>
+      <dd>{{ schedArr | date: 'medium' : 'UTC' }} UTC</dd>
+    </ng-container>
+
+    <ng-container *ngIf="result.actualArrivalUtc as actualArr">
+      <dt>Actual arrival</dt>
+      <dd>{{ actualArr | date: 'medium' : 'UTC' }} UTC</dd>
+    </ng-container>
+
+    <!-- AeroTrack-only fields: shown when present, hidden when absent. -->
+    <ng-container *ngIf="result.terminal as terminal">
+      <dt>Terminal</dt>
+      <dd>{{ terminal }}</dd>
+    </ng-container>
+
+    <ng-container *ngIf="result.gate as gate">
+      <dt>Gate</dt>
+      <dd>{{ gate }}</dd>
+    </ng-container>
+
+    <ng-container *ngIf="result.delayReason as delayReason">
+      <dt>Delay reason</dt>
+      <dd>{{ delayReason }}</dd>
+    </ng-container>
+  </dl>
+
+  <footer class="card__footer">
+    <span *ngIf="result.source">Source: {{ result.source }}</span>
+    <span *ngIf="result.lastUpdatedUtc as updated">
+      Updated {{ updated | date: 'medium' : 'UTC' }} UTC
+    </span>
+  </footer>
+</article>
