@@ -51,6 +51,8 @@ app.UseExceptionHandler(handler => handler.Run(async context =>
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+    app.UseSwaggerUI(options =>
+        options.SwaggerEndpoint("/openapi/v1.json", "Flight Status API v1"));
 }
 
 app.UseCors(FrontendCors);
